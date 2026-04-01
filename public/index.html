@@ -1,0 +1,67 @@
+
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxe Cocktails</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&amp;family=Cormorant+Garamond:wght@300;400;600;700&amp;family=Josefin+Sans:wght@300;400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+ </head>
+ <body class="h-full">
+  <div class="app-wrapper" id="appWrapper">
+   <!-- Floating Nav -->
+   <nav class="glass-nav" id="mainNav"><span class="nav-logo" id="navLogo">LUXE</span> <span class="nav-link" id="navRandom">Random</span> <span class="nav-link" id="navFavs">Favorites</span></nav>
+   <!-- Hero -->
+   <section class="hero-section">
+    <div class="hero-bg"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="sparkle-container" id="sparkleContainer"></div>
+    <div style="position:relative; z-index:10; display:flex; flex-direction:column; align-items:center; gap:20px; padding:20px;">
+     <div class="hero-subtitle" id="heroSubtitle">THE ART OF MIXOLOGY</div>
+     <h1 class="hero-title" id="heroTitle">Luxe Cocktails</h1>
+     <div class="diamond-sep"><div class="line"></div><div class="diamond"></div><div class="line"></div></div>
+     <p class="hero-tagline" id="heroTagline">Where every sip tells a story of elegance and craft</p>
+     <div style="opacity:0; animation: subtitleReveal 1s ease 0.9s forwards;"><button class="cta-btn" id="exploreBtn"> Explore Collection <i data-lucide="arrow-down" style="width:16px;height:16px;"></i> </button></div>
+    </div>
+    <div class="scroll-indicator"><div class="scroll-mouse"></div><span style="font-size:0.65rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--secondary);">Scroll</span></div>
+   </section>
+   <!-- Recipes Section -->
+   <section id="recipesSection" style="padding: 80px 20px 60px; max-width: 1200px; margin: 0 auto;">
+    <div style="text-align:center; margin-bottom:50px;">
+     <h2 class="section-heading" id="sectionTitle">Signature Collection</h2>
+     <div style="display:flex; justify-content:center; margin-top:12px;"><div class="gold-line" style="animation-delay:0s;"></div></div>
+    </div>
+    <!-- Search Bar -->
+    <div style="display:flex; justify-content:center; margin-bottom:30px;">
+      <input type="text" id="searchInput" placeholder="Search by name or ingredient..." style="background:var(--glass-light); border:1px solid var(--glass-border); color:var(--text); padding:12px 20px; border-radius:25px; width:100%; max-width:400px; font-family:'Cormorant Garamond',serif; font-size:1rem; backdrop-filter:blur(20px); transition:all 0.3s;" />
+    </div>
+    <!-- Filters -->
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-bottom:40px;" id="filterBar">
+      <button class="filter-btn active" data-filter="all" id="filterAll">All</button>
+      <button class="filter-btn" data-filter="mocktail" id="filterMocktail">Mocktail</button>
+      <button class="filter-btn" data-filter="alcoholic" id="filterAlcoholic">Alcoholic</button>
+    </div>
+    <!-- Cards Grid -->
+    <div id="cardsGrid" style="display:grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap:28px;"></div>
+   </section>
+   <!-- Footer -->
+   <footer id="footerSection" class="luxe-footer" style="padding: 60px 20px; text-align:center;">
+    <div style="max-width:600px; margin:0 auto; display:flex; flex-direction:column; align-items:center; gap:20px;"><span style="font-family:'Playfair Display',serif; font-weight:700; font-size:1.8rem; background:linear-gradient(135deg,var(--text),var(--primary)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;">LUXE</span>
+     <p style="font-family:'Cormorant Garamond',serif; font-size:1.1rem; color:var(--secondary); line-height:1.8;">Crafted with passion for those who appreciate the finer things in life. Every recipe is a journey through flavor, aroma, and artistry.</p>
+     <div class="diamond-sep"><div class="line"></div><div class="diamond"></div><div class="line"></div></div>
+     <p style="font-size:0.75rem; color:var(--secondary); letter-spacing:0.15em;">© 2025 LUXE COCKTAILS · ALL RIGHTS RESERVED</p>
+    </div>
+   </footer>
+   <!-- Modal -->
+   <div class="modal-overlay" id="recipeModal"><div class="modal-content" id="modalContent"></div></div>
+   <!-- Favorites Modal -->
+   <div class="modal-overlay" id="favsModal"><div class="modal-content" id="favsContent"></div></div>
+  </div>
+  <script src="script.js"></script>
+ </body>
+</html>

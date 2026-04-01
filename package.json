@@ -1,0 +1,14 @@
+{
+  "name": "cocktail-explorer",
+  "version": "1.0.0",
+  "description": "Random Cocktail Explorer - Node.js + Express + Beautiful UI",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.7"
+  }
+}
